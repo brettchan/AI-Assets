@@ -1,0 +1,36 @@
+# OS and editor state
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets and machine-local configuration
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+*.kdbx
+
+# Language and test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+node_modules/
+
+# Temporary and generated output
+*.tmp
+*.log
+tmp/
+output/
+
+# Preserve personal-hold directory sentinels, ignore all private contents
+**/personal-hold/*
+!**/personal-hold/.gitignore

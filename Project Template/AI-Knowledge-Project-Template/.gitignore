@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+output/
+tmp/
+
+# User-managed private hold area: keep only the protective ignore file
+personal-hold/*
+!personal-hold/.gitignore

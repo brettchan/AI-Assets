@@ -1,0 +1,2 @@
+id,category,should_trigger,prompt,input_text,expected_behavior,checks_json
+case-01,explicit,true,Use the target skill to complete this request.,Example input,Describe the observable success criteria,"[{""type"":""min_chars"",""value"":1}]"

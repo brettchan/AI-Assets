@@ -1,0 +1,30 @@
+# Obsidian local state
+.obsidian/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets and local environment
+.env
+.env.*
+
+# Temporary files
+*.tmp
+*.log
+__pycache__/
+*.pyc
+
+# Local validation evidence; keep its documentation
+validation/*
+!validation/README.md
+
+# Local distribution artifacts; keep the directory shell
+dist/*
+!dist/.gitkeep
+
+# Workspace-local Skill installations; keep only the directory shell
+.agents/skills/*
+!.agents/skills/.gitkeep

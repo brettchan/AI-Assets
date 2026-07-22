@@ -1,0 +1,11 @@
+# Entity watchlist for the entity-gap sensor.
+# Format: <entity-key>|<display name>|<regex pattern>
+#
+# A source page counts as substantive when the pattern matches at least twice.
+# When the same entity is substantively discussed by at least three source pages,
+# wiki/entities/<entity-key>.md must exist.
+#
+# Example:
+# example-system|Example System|\bExample System\b
+#
+# Keep this list empty until the new knowledge domain produces stable named entities.

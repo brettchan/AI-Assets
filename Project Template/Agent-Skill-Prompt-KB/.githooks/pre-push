@@ -1,0 +1,7 @@
+#!/bin/sh
+set -eu
+
+ROOT=$(git rev-parse --show-toplevel)
+echo "Running Agent Skill/Prompt KB pre-push checks..."
+python3 "$ROOT/scripts/kb_lint.py" --root "$ROOT"
+exec python3 "$ROOT/scripts/installed_audit.py" --root "$ROOT"
